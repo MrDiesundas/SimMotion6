@@ -1,0 +1,3 @@
+# Pose-Slider-GUI.py, Sine-Slider-GUI.py, cad_tripod_fast.py, tripod_kinematics.py
+# (tkinter ships with Python)
+numpy>=2.0

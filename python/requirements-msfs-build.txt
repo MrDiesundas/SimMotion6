@@ -1,0 +1,2 @@
+-r requirements-msfs.txt
+PyInstaller>=6.0,<7

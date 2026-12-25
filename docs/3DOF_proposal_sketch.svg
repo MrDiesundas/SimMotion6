@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1040" width="1160" height="1040" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#666"/>
+    </marker>
+    <marker id="arB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#222"/>
+    </marker>
+  </defs>
+  <rect width="1160" height="1040" fill="#ffffff"/>
+  <text x="20" y="26" font-size="18" font-weight="bold" fill="#1e8449">PROPOSAL v3 (2026-11-29) – independent of the current CAD · preset proposal_v3</text>
+
+  <!-- ============ SIDE VIEW (leg plane), 1 px = 1 mm, base top at y=760 ============ -->
+  <text x="20" y="50" font-size="15" font-weight="bold" fill="#222">Side view – plane of one leg (radial → right, z up)</text>
+
+  <line x1="60" y1="60" x2="60" y2="790" stroke="#999" stroke-dasharray="12 4 2 4"/>
+  <text x="66" y="800" fill="#999">centre</text>
+
+  <!-- base plate, half width 325 -->
+  <rect x="30" y="760" width="355" height="15" fill="#d5d5d5" stroke="#333"/>
+  <line x1="385" y1="745" x2="385" y2="790" stroke="#c0392b" stroke-width="2"/>
+  <text x="330" y="740" fill="#c0392b">base edge (650/2)</text>
+
+  <!-- pneumatic cylinder -->
+  <rect x="47" y="600" width="26" height="152" fill="#f3e3b5" stroke="#333"/>
+  <line x1="60" y1="600" x2="60" y2="440" stroke="#333" stroke-width="5"/>
+  <text x="78" y="752" fill="#8a6d00">cylinder ≈ 500 N ↑</text>
+
+  <!-- motor behind (offset ~70 mm out of the page), pointing inward -->
+  <rect x="125" y="635" width="150" height="60" fill="none" stroke="#7f8c8d" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="126" y="728" fill="#7f8c8d">motor (behind, points inward)</text>
+  <!-- right-angle gearbox head -->
+  <rect x="275" y="620" width="90" height="90" fill="#cfd8e3" stroke="#333"/>
+  <circle cx="320" cy="665" r="7" fill="#333"/>
+  <text x="300" y="605" fill="#333">right-angle gearbox ≈ 1:70</text>
+  <text x="300" y="621" fill="#333" font-size="12">(output axis t ⊥ page)</text>
+  <text x="326" y="684" fill="#333" font-weight="bold">S</text>
+
+  <!-- theta -->
+  <line x1="320" y1="665" x2="230" y2="665" stroke="#999" stroke-dasharray="4 3"/>
+  <path d="M 260 665 A 60 60 0 0 1 260.2 659.8" fill="none" stroke="#c0392b" stroke-width="2"/>
+  <text x="170" y="690" fill="#c0392b">θ0 = 5°</text>
+
+  <!-- crank -->
+  <line x1="320" y1="665" x2="200.5" y2="654.5" stroke="#c0392b" stroke-width="8" stroke-linecap="round"/>
+  <text x="236" y="690" fill="#c0392b" font-weight="bold">a = 120</text>
+  <!-- rod -->
+  <line x1="200.5" y1="654.5" x2="210" y2="495" stroke="#2471a3" stroke-width="7" stroke-linecap="round"/>
+  <text x="218" y="580" fill="#2471a3" font-weight="bold">L = 180</text>
+  <circle cx="200.5" cy="654.5" r="8" fill="#fff" stroke="#333" stroke-width="2"/>
+  <text x="84" y="612" fill="#333">C: hinge ∥ shaft</text>
+  <path d="M 225.4 656.7 A 25 25 0 0 0 202 629.5" fill="none" stroke="#7d3c98" stroke-width="1.5"/>
+  <text x="228" y="630" fill="#7d3c98">μ ≈ 88°</text>
+
+  <!-- ball joint: housing on rod, stud up into top plate -->
+  <rect x="190.5" y="466" width="39" height="30" fill="#d9d9d9" stroke="#333" stroke-width="1.5"/>
+  <rect x="204" y="440" width="12" height="28" fill="#b8b8b8" stroke="#333"/>
+  <circle cx="210" cy="474.8" r="13.5" fill="#9a9a9a" stroke="#222" stroke-width="1.5"/>
+  <text x="236" y="470" fill="#333">P: ball joint TBS16, stud ⊥ plate</text>
+  <text x="236" y="486" fill="#555">limit 18° (mech. ±20°)</text>
+
+  <!-- joint plane -->
+  <line x1="40" y1="474.8" x2="235" y2="474.8" stroke="#999" stroke-dasharray="4 3"/>
+
+  <!-- top plate (half width 200) + seat -->
+  <rect x="30" y="425" width="230" height="15" fill="#d5d5d5" stroke="#333"/>
+  <line x1="260" y1="410" x2="260" y2="452" stroke="#c0392b" stroke-width="2"/>
+  <text x="266" y="420" fill="#c0392b">top plate edge (400/2)</text>
+  <rect x="35" y="215" width="200" height="205" fill="#eeeeee" stroke="#333"/>
+  <text x="90" y="320" fill="#555">seat + pilot</text>
+
+  <!-- CG -->
+  <circle cx="60" cy="75" r="9" fill="#fff" stroke="#222" stroke-width="2"/>
+  <path d="M60,66 A9,9 0 0 1 69,75 L60,75 z M60,84 A9,9 0 0 1 51,75 L60,75 z" fill="#222"/>
+  <text x="76" y="72" fill="#222" font-weight="bold">CG, 100 kg</text>
+  <text x="76" y="88" fill="#555">assumed 400 mm above joints</text>
+
+  <!-- heave arrow -->
+  <line x1="262" y1="250" x2="262" y2="350" stroke="#222" stroke-width="2.5" marker-start="url(#arB)" marker-end="url(#arB)"/>
+  <text x="272" y="292" fill="#222" font-weight="bold">heave ±40 (cues)</text>
+  <text x="272" y="308" fill="#555">mech. −85 … +78 mm</text>
+
+  <!-- dimensions -->
+  <line x1="60" y1="815" x2="320" y2="815" stroke="#666" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="320" y1="710" x2="320" y2="822" stroke="#bbb"/>
+  <text x="150" y="810" fill="#333" font-weight="bold">R_b = 260</text>
+  <line x1="60" y1="530" x2="210" y2="530" stroke="#666" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="210" y1="498" x2="210" y2="536" stroke="#bbb"/>
+  <text x="100" y="524" fill="#333" font-weight="bold">r_p = 150</text>
+  <line x1="420" y1="760" x2="420" y2="665" stroke="#666" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="365" y1="665" x2="426" y2="665" stroke="#bbb"/>
+  <text x="426" y="718" fill="#333" font-weight="bold">Z_b = 95</text>
+  <line x1="470" y1="760" x2="470" y2="474.8" stroke="#666" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="235" y1="474.8" x2="476" y2="474.8" stroke="#bbb"/>
+  <text x="476" y="560" fill="#333" font-weight="bold">z0 = 285</text>
+  <text x="476" y="576" fill="#555">joint plane</text>
+  <line x1="520" y1="760" x2="520" y2="440" stroke="#1e8449" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <line x1="260" y1="440" x2="526" y2="440" stroke="#bbb"/>
+  <text x="526" y="410" fill="#1e8449" font-weight="bold">H = 320</text>
+  <text x="526" y="426" fill="#1e8449">req. 200…400</text>
+  <line x1="22" y1="474.8" x2="22" y2="75" stroke="#666" marker-start="url(#ar)" marker-end="url(#ar)"/>
+  <text x="28" y="200" fill="#333" font-weight="bold" transform="rotate(-90 28 200)">h_cg ≈ 400</text>
+  <text x="140" y="458" fill="#555" font-size="12">35</text>
+
+  <!-- ============ TOP VIEW, scale 0.65, x forward = up ============ -->
+  <text x="600" y="50" font-size="15" font-weight="bold" fill="#222">Top view (scale 0.65) – 2 legs front, 1 behind</text>
+  <text x="840" y="208" text-anchor="middle" font-weight="bold" fill="#222">FRONT</text>
+
+  <!-- base square 650 and top plate 400 -->
+  <rect x="628.75" y="218.75" width="422.5" height="422.5" fill="#f4f4f4" stroke="#333" stroke-width="2"/>
+  <text x="634" y="636" fill="#333">base plate 650 × 650</text>
+  <rect x="710" y="300" width="260" height="260" fill="none" stroke="#2471a3" stroke-width="2" stroke-dasharray="8 4"/>
+  <text x="714" y="555" fill="#2471a3">top plate 400 × 400</text>
+
+  <!-- axes -->
+  <line x1="840" y1="430" x2="840" y2="240" stroke="#222" stroke-width="1.2" marker-end="url(#arB)"/>
+  <text x="846" y="252" fill="#222">x fwd (roll axis)</text>
+  <line x1="840" y1="430" x2="760" y2="430" stroke="#222" stroke-width="1.2" marker-end="url(#arB)"/>
+  <text x="742" y="422" fill="#222">y</text>
+
+  <!-- circles R_b and r_p -->
+  <circle cx="840" cy="430" r="169" fill="none" stroke="#999" stroke-dasharray="6 4"/>
+  <circle cx="840" cy="430" r="97.5" fill="none" stroke="#999" stroke-dasharray="3 3"/>
+  <!-- cylinder -->
+  <circle cx="840" cy="430" r="24" fill="#f3e3b5" stroke="#333"/>
+
+  <!-- platform triangle -->
+  <polygon points="840,527.5 924.4,381.25 755.6,381.25" fill="#eaf2fb" fill-opacity="0.6" stroke="#2471a3"/>
+
+  <!-- drives: right-angle head (58.5 px) offset 70 mm along +t, motor 150 x 60 mm pointing inward -->
+  <g transform="translate(885.5 599) rotate(-90)">
+    <rect x="29.25" y="-19.5" width="97.5" height="39" fill="#e8e8e8" stroke="#555"/>
+    <rect x="-29.25" y="-29.25" width="58.5" height="58.5" fill="#cfd8e3" stroke="#333"/>
+  </g>
+  <g transform="translate(963.65 306.1) rotate(150)">
+    <rect x="29.25" y="-19.5" width="97.5" height="39" fill="#e8e8e8" stroke="#555"/>
+    <rect x="-29.25" y="-29.25" width="58.5" height="58.5" fill="#cfd8e3" stroke="#333"/>
+  </g>
+  <g transform="translate(670.85 384.9) rotate(30)">
+    <rect x="29.25" y="-19.5" width="97.5" height="39" fill="#e8e8e8" stroke="#555"/>
+    <rect x="-29.25" y="-29.25" width="58.5" height="58.5" fill="#cfd8e3" stroke="#333"/>
+  </g>
+  <!-- output shafts S -> head -->
+  <line x1="840" y1="599" x2="885.5" y2="599" stroke="#333" stroke-width="3"/>
+  <line x1="986.4" y1="345.5" x2="963.65" y2="306.1" stroke="#333" stroke-width="3"/>
+  <line x1="693.6" y1="345.5" x2="670.85" y2="384.9" stroke="#333" stroke-width="3"/>
+
+  <!-- crank + rod (projected) in the leg planes -->
+  <line x1="840" y1="599" x2="840" y2="527.5" stroke="#c0392b" stroke-width="5"/>
+  <line x1="986.4" y1="345.5" x2="924.4" y2="381.25" stroke="#c0392b" stroke-width="5"/>
+  <line x1="693.6" y1="345.5" x2="755.6" y2="381.25" stroke="#c0392b" stroke-width="5"/>
+  <circle cx="840" cy="527.5" r="7" fill="#fff" stroke="#333" stroke-width="2"/>
+  <circle cx="924.4" cy="381.25" r="7" fill="#fff" stroke="#333" stroke-width="2"/>
+  <circle cx="755.6" cy="381.25" r="7" fill="#fff" stroke="#333" stroke-width="2"/>
+
+  <!-- labels -->
+  <text x="840" y="662" text-anchor="middle" fill="#222" font-weight="bold">leg 0 (rear) φ = 180°</text>
+  <text x="1056" y="335" fill="#222" font-weight="bold">leg 1</text>
+  <text x="1056" y="351" fill="#555">front right</text>
+  <text x="1056" y="367" fill="#555">φ = 300°</text>
+  <text x="578" y="335" fill="#222" font-weight="bold">leg 2</text>
+  <text x="578" y="351" fill="#555">front left</text>
+  <text x="578" y="367" fill="#555">φ = 60°</text>
+  <text x="840" y="690" text-anchor="middle" fill="#555">heads offset 70 mm along the shaft (same rotational sense),</text>
+  <text x="840" y="706" text-anchor="middle" fill="#555">motors point inward under the seat; cranks in the radial planes</text>
+
+  <!-- ============ TABLE ============ -->
+  <rect x="20" y="840" width="1120" height="190" fill="#f7f7f7" stroke="#ccc"/>
+  <text x="34" y="862" font-weight="bold" fill="#222">Dimensions (mm, deg)</text>
+  <text x="34" y="882" fill="#333">R_b 260 · Z_b 95 · crank a 120 · rod L 180 · r_p 150 · θ0 5° · leg azimuths 180° / 300° / 60°</text>
+  <text x="34" y="900" fill="#333">crank software limits −38…+55° (used −32…+47°) · mechanical end stops ≈ −45…+62° · transmission ≥ 30°</text>
+  <text x="34" y="918" fill="#333">joint plane 285 · top plate underside 320 at neutral (stud 35) · lowest crank tip 31 above base plate</text>
+  <text x="34" y="944" font-weight="bold" fill="#222">Performance (model)</text>
+  <text x="34" y="964" fill="#333">tilt guaranteed: 16.7° at heave 0, 13.4° at ±40 mm (roll ±17.5°, nose-down pitch 19.3°) · limited by the ball joint (18°)</text>
+  <text x="34" y="982" fill="#333">crank torque (CG 400): static ≤ 67 Nm, +0.5 g / tilt acceleration ≤ 110 Nm · rod force ≤ 0.95 kN · motor at 1:70: ≤ 1.0 Nm static, ≤ 1.9 Nm peak</text>
+  <text x="34" y="1000" fill="#333">speed at 4000 rpm, 1:70: heave 720 mm/s, roll 317 °/s, pitch 275 °/s</text>
+  <text x="34" y="1020" fill="#a04000">Drive spec: right-angle planetary, i ≈ 70, rated ≥ 70 Nm, max ≥ 110 Nm, output radial ≥ 1 kN (else external crank bearings) – inline drives do not fit 650 at the front legs</text>
+</svg>

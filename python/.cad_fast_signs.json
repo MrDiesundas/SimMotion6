@@ -1,0 +1,11 @@
+{
+ "base_plate_cpl_motion/Revolute Joint_P": 1.0,
+ "base_plate_cpl_motion/Revolute Joint_R": 1.0,
+ "base_plate_cpl_motion/Revolute Joint_Y": 1.0,
+ "SimMotion_v6/Motor_1": -1.0,
+ "SimMotion_v6/Motor_2": -1.0,
+ "SimMotion_v6/Motor_3": -1.0,
+ "SimMotion_cpl/Motor_1": 1.0,
+ "SimMotion_cpl/Motor_2": 1.0,
+ "SimMotion_cpl/Motor_3": 1.0
+}

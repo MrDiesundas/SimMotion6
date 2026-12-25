@@ -1,0 +1,18 @@
+Glad it's running well! 🎉
+
+Quick recap of where V5.10 stands for your next session:
+
+- __Joystick logger__: `python\teensy_serial_logger_joystick.py --loop` — click button 12 whenever you feel a jump
+- __Watchdog active__: any future hard hang reboots into the e-stop interlock instead of freezing
+- __WND/JMP lines__ in the raw log will localize any remaining jumps by pipeline stage
+
+Sleep well — and next time you fly, if the rig feels good, that's the boring kind of log we like. If not, the profiler will tell us exactly which stage to blame. Good night! ✈️
+
+
+
+
+
+
+flash m5 stack
+--------------
+pio run -d C:\Users\jmcub\Documents\PlatformIO\Projects\SimMotion5\m5stack -t upload
